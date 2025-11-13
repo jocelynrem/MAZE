@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MAZE Generator (Teacher)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>MAZE Passage Generator</h1>
+
+    <label
+      for="passageTitle"
+      style="font-weight: bold; display: block; margin-bottom: 5px"
+      >Passage Title:</label
+    >
+    <input
+      type="text"
+      id="passageTitle"
+      placeholder="Enter a descriptive title here"
+      style="
+        width: 100%;
+        padding: 8px;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+      "
+    />
+
+    <p>Paste your passage below. The first sentence remains untouched.</p>
+
+    <textarea
+      id="passageInput"
+      rows="15"
+      cols="80"
+      placeholder="Paste your reading passage here..."
+    ></textarea>
+    <br />
+    <button onclick="saveAndOpenPassage()">Generate & Open Student Page</button>
+
+    <hr />
+
+    <h2>Instructions for Teacher</h2>
+    <p>
+      After clicking the button, a new tab will open with the student passage.
+      **Share the URL of the new tab with your students.**
+    </p>
+    <div
+      id="feedback"
+      style="margin-top: 10px; font-weight: bold; color: green"
+    ></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
